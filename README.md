@@ -136,7 +136,7 @@ git clone --depth 1 https://github.com/Vieeeeeee/lettering-logo.git ~/.codex/ski
 
 ## 用之前知道一下
 
-- **用量**：一次三版大约 10 分钟、十几万 token，算在你自己的 Claude 账号上。
+- **用量**：一次三版大约 10 分钟、十几万 token，有哪版退回重画会再多一些，都算在你自己的 Claude 账号上。
 - **权限**：`scripts/draw` 会让 Claude Code 在你的电脑上自动运行命令和写文件，不逐条询问。介意的话，先看一遍这个脚本。
 - **版权**：参考图是别人的作品，只在内部对照。成品对外使用前，看看有没有哪版和参考太像。
 
