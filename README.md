@@ -18,7 +18,7 @@
 
 ### 夜骑
 
-夜间骑行社：夜里一束车灯劈开黑。车灯轨迹写成字、光照到的地方黑黄反转、字自己变成车。SVG：[A](showcase/yeqi-a.svg) · [B](showcase/yeqi-b.svg) · [C](showcase/yeqi-c.svg)
+夜间骑行社：夜里一束车灯劈开黑。车灯轨迹写成字、光照到的地方黑黄反转、两轮月亮变成一前一后的车轮。SVG：[A](showcase/yeqi-a.svg) · [B](showcase/yeqi-b.svg) · [C](showcase/yeqi-c.svg)
 
 ![夜骑](showcase/yeqi.png)
 
