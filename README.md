@@ -1,6 +1,6 @@
 # lettering-logo
 
-![案例：HONK、夜骑、OCTO、浪起来、NAP、干饭](showcase/board.png)
+![案例：HONK、功夫、夜骑、摸鱼、OCTO、出圈、浪起来、干饭、醒狮、NAP](showcase/board.png)
 
 一个给 AI agent 用的 Skill：把一个词做成字体、字标、图文 logo 或字体动画，成品是可编辑的矢量 SVG。
 
@@ -8,7 +8,7 @@
 
 ## 案例
 
-每个词给一份任务书，一次出三版。品牌都是虚构的。
+每个词写一份任务书，一次出三版，再挑着改一轮。品牌都是虚构的。
 
 ### HONK
 
@@ -16,11 +16,23 @@
 
 ![HONK](showcase/honk.png)
 
+### 功夫
+
+功夫茶饮店：「夫」就是出招的人。扫堂腿、端茶腿、一字马。SVG：[A](showcase/gongfu-a.svg) · [B](showcase/gongfu-b.svg) · [C](showcase/gongfu-c.svg)
+
+![功夫](showcase/gongfu.png)
+
 ### 夜骑
 
 夜间骑行社：夜里一束车灯劈开黑。车灯轨迹写成字、光照到的地方黑黄反转、两轮月亮变成一前一后的车轮。SVG：[A](showcase/yeqi-a.svg) · [B](showcase/yeqi-b.svg) · [C](showcase/yeqi-c.svg)
 
 ![夜骑](showcase/yeqi.png)
+
+### 摸鱼
+
+办公小物：「摸」的手已经伸到「鱼」身上。鱼从掌心溜出去、手指戳到鱼脸、四根手指挠鱼肚皮。SVG：[A](showcase/moyu-a.svg) · [B](showcase/moyu-b.svg) · [C](showcase/moyu-c.svg)
+
+![摸鱼](showcase/moyu.png)
 
 ### OCTO
 
@@ -28,11 +40,17 @@
 
 ![OCTO](showcase/octo.png)
 
-### NAP
+### 出圈
 
-懒人沙发：一只熊睡成一个词。仰着睡、瘫着睡、撅着睡。SVG：[A](showcase/nap-a.svg) · [B](showcase/nap-b.svg) · [C](showcase/nap-c.svg)
+青年创作展：「圈」关不住里面的东西。小人举手顶穿框、一刀掀开盖子、方块从圆里顶出来。SVG：[A](showcase/chuquan-a.svg) · [B](showcase/chuquan-b.svg) · [C](showcase/chuquan-c.svg)
 
-![NAP](showcase/nap.png)
+![出圈](showcase/chuquan.png)
+
+### 浪起来
+
+海边音乐节：三个字共用一道浪，水花都是跳起来的人。SVG：[B](showcase/langqilai-b.svg)
+
+<img src="showcase/langqilai.png" alt="浪起来" width="50%">
 
 ### 干饭
 
@@ -40,11 +58,17 @@
 
 ![干饭](showcase/ganfan.png)
 
-### 浪起来
+### 醒狮
 
-海边音乐节：三个字共用一道浪，水花都是跳起来的人。SVG：[B](showcase/langqilai-b.svg)
+舞狮社：鼓声一响，两个字睁开眼就是一张狮脸。鼓面、刀劈、一口吼醒。SVG：[A](showcase/xingshi-a.svg) · [B](showcase/xingshi-b.svg) · [C](showcase/xingshi-c.svg)
 
-<img src="showcase/langqilai.png" alt="浪起来" width="50%">
+![醒狮](showcase/xingshi.png)
+
+### NAP
+
+懒人沙发：一只熊睡成一个词。仰着睡、瘫着睡、撅着睡。SVG：[A](showcase/nap-a.svg) · [B](showcase/nap-b.svg) · [C](showcase/nap-c.svg)
+
+![NAP](showcase/nap.png)
 
 最拿手的是粗壮的外形、两三个平色、字本身变成一个角色或一整块。细宋体、毛笔飞白这类也能做，但效果没这么稳。
 
