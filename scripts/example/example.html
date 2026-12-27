@@ -1,0 +1,8 @@
+<!doctype html><meta charset="utf-8"><title>例子</title><style>body{margin:0;background:#fff}canvas{display:block;width:100vw}</style>
+<canvas id="c" width="1320" height="800"></canvas><script src="data.js"></script><script src="anim.js"></script><script>
+const X=c.getContext('2d'),D=prep(DATA),DUR=3;
+const IN={g:[0,.8],a1:[.4,.4],a2:[.7,.3],b1:[.6,.4],b2:[.8,.35],b3:[.95,.35]}; // [起, 时长]，按书写顺序错开
+window.seek=t=>{const F=([x,y])=>[x,y+6*Math.sin(x/160-t*4)*ss(P(t,1.2,1.8))*(1-ss(P(t,2.1,2.5)))]; // 同一个位移场
+  X.fillStyle='#fff';X.fillRect(0,0,1320,800);X.fillStyle='#111';
+  for(const id in D.strokes){const[a,d]=IN[id];reveal(X,D.strokes[id],inn(P(t,2.4,2.95)),out(P(t,a,a+d)),F)}};
+play(DUR)</script>

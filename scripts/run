@@ -1,0 +1,7 @@
+#!/bin/zsh
+# 用法：run 脚本.py 参数…   脚本可以是工作目录里自己写的，也可以是本目录的 svg.py / render.py / example/example.py
+# 依赖由 uv 临时准备；自己写的脚本里可以直接 import strokes
+D="${0:A:h}"; f="$1"; shift
+[[ -f "$f" ]] || f="$D/$f"
+PYTHONPATH="$D" PYTHONDONTWRITEBYTECODE=1 exec uv run --no-project -q --python 3.12 \
+  --with shapely --with numpy --with scipy --with fonttools --with pillow --with playwright python "$f" "$@"
