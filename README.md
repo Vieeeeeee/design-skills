@@ -1,8 +1,29 @@
 # lettering-logo
 
+![六款案例：HONK、夜骑、OCTO、浪起来、NAP、干饭](showcase/board.png)
+
 一个给 AI agent 用的 Skill：把一个词做成字体、字标、图文 logo 或字体动画，成品是可编辑的矢量 SVG。
 
 核心想法：**好看主要来自参考和任务书。** agent 先找三张风格不同的参考图，各学一样（构思 / 字形 / 颜色质感），写成一份短任务书，再交给一个全新的 Claude Opus 5.6 一次画出三版。
+
+## 案例
+
+上面六款都是用这个 Skill 做的，每个词一次出三版，挑一版展示。品牌都是虚构的。点名字看 SVG。
+
+| 词 | 用在哪 | 想法 |
+|---|---|---|
+| [HONK](showcase/honk.svg) | 辣酱 | 四个字母就是大鹅咬紧的牙 |
+| [夜骑](showcase/yeqi.svg) | 夜间骑行社 | 一束车灯扫过，照到的地方黑黄反转 |
+| [OCTO](showcase/octo.svg) | 同城快递 | 八只手抱着四件货，两只手抱一件 |
+| [浪起来](showcase/langqilai.svg) | 海边音乐节 | 热浪穿过三个字，「来」戴着墨镜咧嘴笑 |
+| [NAP](showcase/nap.svg) | 懒人沙发 | 脸贴地、屁股朝天，睡成一个词 |
+| [干饭](showcase/ganfan.svg) | 盖饭小店 | 「干」是一张馋得吐舌头的脸 |
+
+一次出的三版长这样，由三张参考各主导一版：
+
+![夜骑的三版](showcase/yeqi-3.png)
+
+最拿手的是粗壮的外形、两三个平色、字本身变成一个角色或一整块。细宋体、毛笔飞白这类也能做，但效果没这么稳。
 
 ## 安装
 
@@ -64,6 +85,7 @@ scripts/draw                  从 Codex 等 agent 派给 Claude Code
 scripts/run + svg.py          出图、对比图、自查
 scripts/render.py             把动画网页渲成 mp4
 scripts/strokes.py, anim.js   按笔画造字和写字动画的小工具
+showcase/                     README 里的案例
 ```
 
 ## 许可证
