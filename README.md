@@ -1,6 +1,6 @@
 # lettering-logo
 
-![六款案例：HONK、夜骑、OCTO、浪起来、NAP、干饭](showcase/board.png)
+![案例：HONK、夜骑、OCTO、浪起来、NAP、干饭](showcase/board.png)
 
 一个给 AI agent 用的 Skill：把一个词做成字体、字标、图文 logo 或字体动画，成品是可编辑的矢量 SVG。
 
@@ -8,20 +8,43 @@
 
 ## 案例
 
-上面六款都是用这个 Skill 做的，每个词一次出三版，挑一版展示。品牌都是虚构的。点名字看 SVG。
+每个词给一份任务书，一次出三版。品牌都是虚构的。
 
-| 词 | 用在哪 | 想法 |
-|---|---|---|
-| [HONK](showcase/honk.svg) | 辣酱 | 四个字母就是大鹅咬紧的牙 |
-| [夜骑](showcase/yeqi.svg) | 夜间骑行社 | 一束车灯扫过，照到的地方黑黄反转 |
-| [OCTO](showcase/octo.svg) | 同城快递 | 八只手抱着四件货，两只手抱一件 |
-| [浪起来](showcase/langqilai.svg) | 海边音乐节 | 热浪穿过三个字，「来」戴着墨镜咧嘴笑 |
-| [NAP](showcase/nap.svg) | 懒人沙发 | 脸贴地、屁股朝天，睡成一个词 |
-| [干饭](showcase/ganfan.svg) | 盖饭小店 | 「干」是一张馋得吐舌头的脸 |
+### HONK
 
-一次出的三版长这样，由三张参考各主导一版：
+辣酱：一只冲你骂街的大鹅。字母拼成鹅、字塞满辣酱瓶、字就是咬紧的牙。SVG：[A](showcase/honk-a.svg) · [B](showcase/honk-b.svg) · [C](showcase/honk-c.svg)
 
-![夜骑的三版](showcase/yeqi-3.png)
+![HONK](showcase/honk.png)
+
+### 夜骑
+
+夜间骑行社：夜里一束车灯劈开黑。车灯轨迹写成字、光照到的地方黑黄反转、字自己变成车。SVG：[A](showcase/yeqi-a.svg) · [B](showcase/yeqi-b.svg) · [C](showcase/yeqi-c.svg)
+
+![夜骑](showcase/yeqi.png)
+
+### OCTO
+
+同城快递：一只章鱼八只手同时送货。八只手各干各的、两行字抱成一只章鱼、章鱼抱紧四件货。SVG：[A](showcase/octo-a.svg) · [B](showcase/octo-b.svg) · [C](showcase/octo-c.svg)
+
+![OCTO](showcase/octo.png)
+
+### NAP
+
+懒人沙发：一只熊睡成一个词。仰着睡、瘫着睡、撅着睡。SVG：[A](showcase/nap-a.svg) · [B](showcase/nap-b.svg) · [C](showcase/nap-c.svg)
+
+![NAP](showcase/nap.png)
+
+### 干饭
+
+盖饭小店：馋得顾不上说话。埋头扒饭、叼着虾还盯着饭、馋得吐舌头。SVG：[A](showcase/ganfan-a.svg) · [B](showcase/ganfan-b.svg) · [C](showcase/ganfan-c.svg)
+
+![干饭](showcase/ganfan.png)
+
+### 浪起来
+
+海边音乐节：三个字共用一道浪，水花都是跳起来的人。SVG：[B](showcase/langqilai-b.svg)
+
+<img src="showcase/langqilai.png" alt="浪起来" width="50%">
 
 最拿手的是粗壮的外形、两三个平色、字本身变成一个角色或一整块。细宋体、毛笔飞白这类也能做，但效果没这么稳。
 
