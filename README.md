@@ -1,6 +1,6 @@
 # lettering-logo
 
-![案例：HONK、功夫、夜骑、摸鱼、OCTO、出圈、浪起来、干饭、醒狮、NAP](showcase/board.png)
+![案例：HONK、功夫、夜骑、摸鱼、OCTO、出圈、浪起来、干饭、醒狮、NAP](showcase/board.gif)
 
 一个给 AI agent 用的 Skill：把一个词做成字体、字标、图文 logo 或字体动画，成品是可编辑的矢量 SVG。
 
@@ -8,11 +8,13 @@
 
 ## 案例
 
-每个词写一份任务书，一次出三版，再挑着改一轮。品牌都是虚构的。
+每个词写一份任务书，一次出三版，再挑着改一轮；每个词挑一版做成动画，也是写一份任务书、由模型直接写代码动起来。品牌都是虚构的。
 
 ### HONK
 
 辣酱：一只冲你骂街的大鹅。字母拼成鹅、字塞满辣酱瓶、字就是咬紧的牙。SVG：[A](showcase/honk-a.svg) · [B](showcase/honk-b.svg) · [C](showcase/honk-c.svg)
+
+<img src="showcase/honk.gif" alt="HONK动效" width="50%">
 
 ![HONK](showcase/honk.png)
 
@@ -20,11 +22,15 @@
 
 功夫茶饮店：「夫」就是出招的人。扫堂腿、端茶腿、一字马。SVG：[A](showcase/gongfu-a.svg) · [B](showcase/gongfu-b.svg) · [C](showcase/gongfu-c.svg)
 
+<img src="showcase/gongfu.gif" alt="功夫动效" width="50%">
+
 ![功夫](showcase/gongfu.png)
 
 ### 夜骑
 
 夜间骑行社：夜里一束车灯劈开黑。车灯轨迹写成字、光照到的地方黑黄反转、两轮月亮变成一前一后的车轮。SVG：[A](showcase/yeqi-a.svg) · [B](showcase/yeqi-b.svg) · [C](showcase/yeqi-c.svg)
+
+<img src="showcase/yeqi.gif" alt="夜骑动效" width="50%">
 
 ![夜骑](showcase/yeqi.png)
 
@@ -32,11 +38,15 @@
 
 办公小物：「摸」的手已经伸到「鱼」身上。鱼从掌心溜出去、手指戳到鱼脸、四根手指挠鱼肚皮。SVG：[A](showcase/moyu-a.svg) · [B](showcase/moyu-b.svg) · [C](showcase/moyu-c.svg)
 
+<img src="showcase/moyu.gif" alt="摸鱼动效" width="50%">
+
 ![摸鱼](showcase/moyu.png)
 
 ### OCTO
 
 同城快递：一只章鱼八只手同时送货。八只手各干各的、两行字抱成一只章鱼、章鱼抱紧四件货。SVG：[A](showcase/octo-a.svg) · [B](showcase/octo-b.svg) · [C](showcase/octo-c.svg)
+
+<img src="showcase/octo.gif" alt="OCTO动效" width="50%">
 
 ![OCTO](showcase/octo.png)
 
@@ -44,17 +54,21 @@
 
 青年创作展：「圈」关不住里面的东西。小人举手顶穿框、一刀掀开盖子、方块从圆里顶出来。SVG：[A](showcase/chuquan-a.svg) · [B](showcase/chuquan-b.svg) · [C](showcase/chuquan-c.svg)
 
+<img src="showcase/chuquan.gif" alt="出圈动效" width="50%">
+
 ![出圈](showcase/chuquan.png)
 
 ### 浪起来
 
 海边音乐节：三个字共用一道浪，水花都是跳起来的人。SVG：[B](showcase/langqilai-b.svg)
 
-<img src="showcase/langqilai.png" alt="浪起来" width="50%">
+<img src="showcase/langqilai.gif" alt="浪起来动效" width="49%"><img src="showcase/langqilai.png" alt="浪起来" width="49%">
 
 ### 干饭
 
 盖饭小店：馋得顾不上说话。埋头扒饭、叼着虾还盯着饭、馋得吐舌头。SVG：[A](showcase/ganfan-a.svg) · [B](showcase/ganfan-b.svg) · [C](showcase/ganfan-c.svg)
+
+<img src="showcase/ganfan.gif" alt="干饭动效" width="50%">
 
 ![干饭](showcase/ganfan.png)
 
@@ -62,11 +76,15 @@
 
 舞狮社：鼓声一响，两个字睁开眼就是一张狮脸。鼓面、刀劈、一口吼醒。SVG：[A](showcase/xingshi-a.svg) · [B](showcase/xingshi-b.svg) · [C](showcase/xingshi-c.svg)
 
+<img src="showcase/xingshi.gif" alt="醒狮动效" width="50%">
+
 ![醒狮](showcase/xingshi.png)
 
 ### NAP
 
 懒人沙发：一只熊睡成一个词。仰着睡、瘫着睡、撅着睡。SVG：[A](showcase/nap-a.svg) · [B](showcase/nap-b.svg) · [C](showcase/nap-c.svg)
+
+<img src="showcase/nap.gif" alt="NAP动效" width="50%">
 
 ![NAP](showcase/nap.png)
 
@@ -77,13 +95,13 @@
 Claude Code：
 
 ```bash
-git clone https://github.com/Vieeeeeee/lettering-logo.git ~/.claude/skills/lettering-logo
+git clone --depth 1 https://github.com/Vieeeeeee/lettering-logo.git ~/.claude/skills/lettering-logo
 ```
 
 Codex：
 
 ```bash
-git clone https://github.com/Vieeeeeee/lettering-logo.git ~/.codex/skills/lettering-logo
+git clone --depth 1 https://github.com/Vieeeeeee/lettering-logo.git ~/.codex/skills/lettering-logo
 ```
 
 装好后新开一个对话。更新时在那个文件夹里运行 `git pull`。
