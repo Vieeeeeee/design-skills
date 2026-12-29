@@ -1,0 +1,34 @@
+#!/bin/zsh
+# 把任务书交给本机 Claude Code 的 Opus 5.6 去做。给 Codex 和其他 agent 用。
+#   draw 任务书.md               派一次，等它做完，打印它的回报
+#   draw 任务书.md --fix '意见'   发回同一个 Opus 对话修改
+# 需要联网和写作品文件夹；在 Codex 里要在沙箱外运行。
+set -u
+[[ $# -ge 1 && -f "$1" ]] || { sed -n '2,5p' "$0"; exit 2 }
+if [[ -n "${CODEX_SANDBOX:-}${CODEX_SANDBOX_NETWORK_DISABLED:-}" ]]; then
+  echo '现在在 Codex 沙箱里，连不上 Claude。请申请在沙箱外重新运行同一条命令。'; exit 3
+fi
+CL=$(whence -p claude || true); [[ -n "$CL" ]] || CL="$HOME/.local/bin/claude"
+[[ -x "$CL" ]] || { echo '没找到 Claude Code（claude 命令）。先安装并登录，再派。'; exit 4 }
+brief="${1:A}"; dir="${brief:h}"; ses="$dir/.opus对话"; effort=high
+if grep -n '【' "$brief"; then echo '任务书还有没填的【】，填完再派。'; exit 2; fi
+if [[ "${2:-}" == --fix ]]; then
+  [[ -s "$ses" && -n "${3:-}" ]] || { echo '没有可以接着改的对话，或没写意见。'; exit 2 }
+  extra=(--resume "$(<$ses)"); ask="$3
+改完存回原文件；成品.png 和源文件.html 一起更新。用中文说明改了什么。"
+else
+  [[ -e "$ses" ]] && { echo "这份任务书已经派过了。要修改用：draw ${brief:t} --fix '意见'"; exit 2 }
+  id=$(uuidgen | tr 'A-Z' 'a-z'); echo $id > "$ses"; extra=(--session-id $id); ask="读 $brief，照它完成。"
+fi
+cd "$dir"; out=$(mktemp)
+for v in ${(k)parameters[(I)CLAUDE*]}; do unset $v; done
+"$CL" -p "$ask" --model claude-opus-5-6 --effort $effort --permission-mode acceptEdits \
+  --allowedTools 'Bash,Read,Write,Edit,Glob,Grep' --output-format json "${extra[@]}" </dev/null >"$out" 2>"$out.err"
+python3 - "$out" <<'P'
+import json,sys
+try: d=json.load(open(sys.argv[1]))
+except Exception: print('没有派成功：',open(sys.argv[1]+'.err').read()[-800:] or '没有输出'); sys.exit(1)
+print(d.get('result','')); print(f"\n[模型 {'、'.join(d.get('modelUsage',{})) or '未知'}，用时 {d.get('duration_ms',0)/60000:.1f} 分钟]"); sys.exit(bool(d.get('is_error')))
+P
+rc=$?; [[ $rc -ne 0 && "${2:-}" != --fix && -z "$(print -l "$dir"/*.(png|html)(N))" ]] && rm -f "$ses"
+rm -f "$out" "$out.err"; exit $rc
