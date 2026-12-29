@@ -74,6 +74,7 @@
 
 ## 用之前知道一下
 
+- **找图工具**：参考图从 Pinterest MCP 来，安装见 [首页](../README.md#安装)。也可以自己给图。
 - **生图工具**：主角靠它画，命令行或 MCP 都行，agent 会把用法写进任务书。案例用的是 GPT Image 和 Nano Banana。在 Codex 里用时，派出去的 Claude Code 只能用命令行工具，否则由 agent 先把主角图生好。
 - **时间**：任务书里定的是一张 30 分钟左右，会多次调用生图。
 - **测试情况**：五种感觉里，“好笑”反复调过，其他四种各测过一张。
@@ -85,6 +86,7 @@
 ```text
 SKILL.md                    流程
 references/任务书模板.md      画海报的任务书
+references/找图工具.md        Pinterest MCP 的安装和用法
 scripts/draw                从 Codex 等 agent 派给 Claude Code
 scripts/air.py              量干净留白，看画面偏满还是偏空
 ```

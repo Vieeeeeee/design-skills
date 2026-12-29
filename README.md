@@ -23,6 +23,25 @@
 
 ## 安装
 
+### 1. 先装找图工具
+
+成品好不好，先看参考图找得准不准。两个 Skill 都靠 [Pinterest MCP](https://github.com/sunkimk/pinterest-mcp) 搜图、看图、下原图：开源，免登录，免密钥，需要 Node.js 20.18 以上。
+
+```bash
+# 预热：第一次要下载，先跑一遍，免得启动超时
+npx -y @sunkimkk/pinterest-mcp </dev/null
+
+# Claude Code
+claude mcp add pinterest --scope user -- npx -y @sunkimkk/pinterest-mcp
+
+# Codex
+codex mcp add pinterest -- npx -y @sunkimkk/pinterest-mcp
+```
+
+打不开 Pinterest 的网络要加代理，写法见 [找图工具说明](skills/poster-design/references/找图工具.md#连不上时)。
+
+### 2. 再装 Skill
+
 两个一起装，会问你装到哪个 agent：
 
 ```bash
@@ -39,7 +58,9 @@ mkdir -p ~/.claude/skills
 cp -R design-skills/skills/* ~/.claude/skills/
 ```
 
-装好后新开一个对话，直接说“把「山中无事」设计成字标”或“把「在路上了」做成海报”。
+### 3. 试一下
+
+新开一个对话，先说“用 Pinterest 搜几张中文海报给我看看”，看得到图就是装好了。然后直接说“把「山中无事」设计成字标”或“把「在路上了」做成海报”。
 
 **以前装过 `lettering-logo` 的**：这个仓库原来叫 `lettering-logo`，Skill 现在移到了 `skills/lettering-logo/`。在旧文件夹里 `git pull` 会找不到 Skill，请删掉旧文件夹，按上面重装一次。
 
@@ -49,6 +70,7 @@ cp -R design-skills/skills/* ~/.claude/skills/
 |---|---|
 | [Claude Code](https://claude.com/claude-code)，已登录，能用 Opus 5.6 | 都要。在 Codex 里用也要装，画图那一步会交给它 |
 | Google Chrome、[uv](https://docs.astral.sh/uv/)、zsh | 都要。macOS 自带 zsh |
+| Node.js 20.18 以上、[Pinterest MCP](https://github.com/sunkimk/pinterest-mcp) | 都要，找参考图用。三张参考都自己给的话可以不装 |
 | 生图工具（命令行或 MCP） | 只有 poster-design，画主角用。没有也能做纯图形的海报 |
 | ffmpeg | 只有 lettering-logo 做动画时 |
 
@@ -59,6 +81,10 @@ cp -R design-skills/skills/* ~/.claude/skills/
 - **用量**：都算在你自己的 Claude 账号和生图额度上，具体见各自的说明。
 - **权限**：两个 Skill 里的 `scripts/draw` 会让 Claude Code 在你的电脑上自动运行命令和写文件，不逐条询问。介意的话，先看一遍这个脚本。
 - **版权**：参考图是别人的作品，只在内部对照。成品对外使用前，看看有没有和参考太像，再确认用到的字体可以商用。
+
+## 致谢
+
+找图靠 [sunkimk/pinterest-mcp](https://github.com/sunkimk/pinterest-mcp)（MIT）。它是独立的第三方项目，用的是 Pinterest 网页接口；Pinterest 改版时可能要等它更新。
 
 ## 许可证
 

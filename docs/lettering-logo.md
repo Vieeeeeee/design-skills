@@ -122,7 +122,7 @@
 
 在 macOS 上测试过。Linux 没有测试，Windows 建议用 WSL。
 
-找参考时，有 Pinterest 之类的找图工具效果更好；没有就用网页搜索，也可以自己给图。
+找参考用 Pinterest MCP，安装见 [首页](../README.md#安装)。也可以自己给图。
 
 ## 用之前知道一下
 
@@ -138,6 +138,7 @@
 SKILL.md                      流程
 references/任务书模板.md        画字标的任务书
 references/动画任务书模板.md     做动画的任务书
+references/找图工具.md          Pinterest MCP 的安装和用法
 scripts/draw                  从 Codex 等 agent 派给 Claude Code
 scripts/run + svg.py          出图、对比图、自查
 scripts/render.py             把动画网页渲成 mp4
